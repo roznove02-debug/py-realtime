@@ -1,0 +1,5 @@
+﻿scenario_max_delay_ms;expected_packets;received_packets;fraction_lost_256;cumulative_lost;jitter_ticks;compound_rtcp_bytes
+0.0;150;151;0;-1;82;60
+20.0;150;150;0;0;95;60
+40.0;150;150;0;0;131;60
+80.0;150;150;0;0;215;60

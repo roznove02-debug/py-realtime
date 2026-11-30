@@ -1,0 +1,10 @@
+﻿series;param_name;param_value;measured_loss_mean_pct;measured_loss_std_pct;reorder_mean_pct;delay_p95_mean_ms
+UDP-1_loss;p_loss_pct;0.0;0.0;0.0;0.0;0.0
+UDP-1_loss;p_loss_pct;1.0;1.07;0.76;0.0;0.0
+UDP-1_loss;p_loss_pct;5.0;6.0;0.94;0.0;0.0
+UDP-1_loss;p_loss_pct;15.0;16.27;2.29;0.0;0.0
+UDP-2_delay;max_delay_ms;0.0;0.0;0.0;0.0;0.0
+UDP-2_delay;max_delay_ms;10.0;0.0;0.0;43.2;16.0
+UDP-2_delay;max_delay_ms;30.0;0.0;0.0;49.33;32.0
+UDP-2_delay;max_delay_ms;60.0;0.0;0.0;61.2;63.0
+UDP-2_delay;max_delay_ms;90.0;0.0;0.0;68.67;94.0
